@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tadjou TCHOTA — R&amp;D Engineer portfolio</title>
+<meta name="claude:search" content="Bilingual English and French personal portfolio of an R&D engineer in embedded systems, hardware prototyping and industrial IoT, prepared for a hardware design challenge and R&D recruiters. It presents a portrait, R&D projects, PCB designs with schematic, layout and 3D views, a tech stack, experience, education and contact details, with an EN/FR language switch. Light page with dark slate text and electric blue accents, like an engineer's CV website.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{base:'#F8FAFC',ink:'#0F172A',accent:'#0284C7',ok:'#10B981'},fontFamily:{sans:['Inter','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+html{scroll-padding-top:80px}
+body{overflow-x:clip}
+.tag{font-family:"JetBrains Mono",monospace;font-size:12.5px;border:1px solid #bae6fd;background:#f0f9ff;color:#0369a1;border-radius:6px;padding:3px 9px}
+.gal{scroll-snap-type:x mandatory;scrollbar-width:thin}
+.gal>figure{scroll-snap-align:start}
+.lang button[aria-pressed=true]{background:#0F172A;color:#fff}
+@keyframes pulse2{0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,.55)}50%{box-shadow:0 0 0 6px rgba(16,185,129,0)}}
+.live{animation:pulse2 2s infinite}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="bg-base text-ink font-sans antialiased">
+
+<header class="sticky top-0 z-50 bg-base/90 backdrop-blur border-b border-slate-200">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-3" aria-label="Main">
+    <a href="#about" class="flex items-center gap-2.5 font-bold text-lg shrink-0">
+      <span class="w-2.5 h-2.5 rounded-full bg-ok live" aria-hidden="true"></span>Tadjou TCHOTA
+    </a>
+    <div class="hidden lg:flex items-center gap-6 text-[15px] text-slate-600">
+      <a class="hover:text-accent" href="#about" data-i="n1">About</a>
+      <a class="hover:text-accent" href="#projects" data-i="n2">R&amp;D Projects</a>
+      <a class="hover:text-accent" href="#stack" data-i="n3">Hardware &amp; Tech Stack</a>
+      <a class="hover:text-accent" href="#experience" data-i="n4">Experience</a>
+      <a class="hover:text-accent" href="#contact" data-i="n5">Contact</a>
+    </div>
+    <div class="flex items-center gap-2">
+      <div class="lang flex rounded-lg border border-slate-300 overflow-hidden text-sm font-semibold" role="group" aria-label="Language">
+        <button type="button" data-l="en" aria-pressed="true" class="px-3 h-10">EN</button>
+        <button type="button" data-l="fr" aria-pressed="false" class="px-3 h-10">FR</button>
+      </div>
+      <a href="#contact" class="hidden sm:inline-block bg-accent hover:bg-sky-700 text-white text-sm font-semibold rounded-lg px-4 py-2.5" data-i="cta">Get in Touch</a>
+      <button id="mbtn" type="button" class="lg:hidden w-10 h-10 rounded-lg border border-slate-300 flex items-center justify-center" aria-expanded="false" aria-controls="mnav" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mnav" class="lg:hidden hidden border-t border-slate-200 bg-base">
+    <div class="max-w-6xl mx-auto px-5 py-3 flex flex-col text-[15px]">
+      <a class="py-2.5" href="#about" data-i="n1">About</a><a class="py-2.5" href="#projects" data-i="n2">R&amp;D Projects</a><a class="py-2.5" href="#stack" data-i="n3">Hardware &amp; Tech Stack</a><a class="py-2.5" href="#experience" data-i="n4">Experience</a><a class="py-2.5" href="#contact" data-i="n5">Contact</a>
+      <a class="py-2.5 text-accent font-semibold" href="#contact" data-i="cta">Get in Touch</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about" class="max-w-6xl mx-auto px-5 pt-14 pb-20 grid lg:grid-cols-[1.25fr_1fr] gap-12 items-center">
+  <div>
+    <span class="inline-block font-mono text-[13px] text-accent bg-sky-50 border border-sky-200 rounded-full px-3.5 py-1.5">Embedded Hardware • PCB &amp; KiCad • IIoT &amp; Robotics</span>
+    <h1 class="mt-6 text-4xl sm:text-5xl lg:text-[56px] font-extrabold leading-[1.05] tracking-tight">Tadjou TCHOTA</h1>
+    <p class="mt-4 text-xl sm:text-2xl font-semibold text-slate-700 leading-snug" data-i="title">R&amp;D Engineer | Embedded Systems, Hardware Prototyping &amp; Industrial IoT</p>
+    <p class="mt-6 text-[17px] text-slate-600 leading-relaxed max-w-2xl" data-i="pitch">I design embedded hardware end to end: from schematics and PCB layout to microcontroller firmware, sensor interfacing and bench testing. I turn ideas into working prototypes with CNC milling, laser cutting, 3D printing and robotics, and I build real-time industrial data acquisition chains that connect machines, PLCs and dashboards.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#projects" class="bg-accent hover:bg-sky-700 text-white font-semibold rounded-lg px-5 py-3" data-i="b1">Explore Technical Projects</a>
+      <a href="https://www.linkedin.com/in/tadjou-tchota" class="border border-slate-300 hover:border-accent hover:text-accent font-semibold rounded-lg px-5 py-3 bg-white" data-i="b2">LinkedIn Profile</a>
+    </div>
+  </div>
+  <div class="flex justify-center lg:justify-end">
+    <div class="relative w-full max-w-[360px]">
+      <div class="relative aspect-[4/5] rounded-2xl border-[6px] border-white shadow-2xl shadow-slate-400/40 overflow-hidden bg-gradient-to-br from-ink via-[#0c2d57] to-accent flex items-center justify-center">
+        <span class="text-white/90 text-7xl font-extrabold select-none" aria-hidden="true">TT</span>
+        <img src="assets/profil.jpg" alt="Tadjou TCHOTA" class="absolute inset-0 w-full h-full object-cover object-top" onerror="this.remove()">
+      </div>
+      <div class="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-white shadow-lg rounded-full px-4 py-2 flex items-center gap-2 text-sm font-semibold whitespace-nowrap border border-slate-200">
+        <span class="w-2 h-2 rounded-full bg-ok" aria-hidden="true"></span><span data-i="loc">Casablanca, Morocco</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="bg-white border-y border-slate-200">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight" data-i="n2">R&amp;D Projects</h2>
+    <p class="mt-3 text-slate-600 max-w-2xl" data-i="pint">Hardware, prototyping and industrial IoT work, from specification to working prototype.</p>
+    <div id="cards" class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    <h3 class="mt-20 text-2xl sm:text-3xl font-extrabold tracking-tight" data-i="pcb">PCB Designs</h3>
+    <p class="mt-3 text-slate-600 max-w-2xl"><span data-i="pcbint">Boards designed from schematic to layout and 3D check, focused on power supply and industrial interfacing.</span> <span class="font-mono text-sm text-accent">Altium Designer · EasyEDA</span></p>
+    <div id="boards" class="mt-10 grid md:grid-cols-2 gap-6"></div>
+  </div>
+</section>
+
+<section id="stack" class="max-w-6xl mx-auto px-5 py-20">
+  <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight" data-i="n3">Hardware &amp; Tech Stack</h2>
+  <div id="skills" class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+</section>
+
+<section id="experience" class="bg-white border-y border-slate-200">
+  <div class="max-w-6xl mx-auto px-5 py-20 grid lg:grid-cols-2 gap-14">
+    <div><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight" data-i="n4">Experience</h2><ol id="exp" class="mt-10 relative border-l-2 border-slate-200 ml-1.5"></ol></div>
+    <div><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight" data-i="ed">Education</h2><ol id="edu" class="mt-10 relative border-l-2 border-slate-200 ml-1.5"></ol></div>
+  </div>
+</section>
+
+<section id="contact" class="bg-ink text-white">
+  <div class="max-w-6xl mx-auto px-5 py-20 grid md:grid-cols-[1.2fr_1fr] gap-10 items-center">
+    <div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight" data-i="ct">Let's build hardware together</h2>
+      <p class="mt-4 text-slate-300 max-w-xl" data-i="ctp">Open to hardware design challenges, R&amp;D collaborations and research lab opportunities.</p>
+    </div>
+    <div class="space-y-3">
+      <a href="mailto:tadjoutchota@gmail.com" class="flex items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl px-5 py-4"><span class="font-mono text-xs text-sky-300 w-20">Email</span><span class="font-semibold break-all">tadjoutchota@gmail.com</span></a>
+      <a href="tel:+212614082774" class="flex items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl px-5 py-4"><span class="font-mono text-xs text-sky-300 w-20" data-i="ph">Phone</span><span class="font-semibold">+212 6 14 08 27 74</span></a>
+      <a href="https://www.linkedin.com/in/tadjou-tchota" class="flex items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl px-5 py-4"><span class="font-mono text-xs text-sky-300 w-20">LinkedIn</span><span class="font-semibold">linkedin.com/in/tadjou-tchota</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-[#0b1222] text-slate-400 text-sm">
+  <div class="max-w-6xl mx-auto px-5 py-6 flex flex-wrap justify-between gap-3">
+    <span>© 2026 Tadjou TCHOTA · <span data-i="loc">Casablanca, Morocco</span></span>
+    <span class="flex gap-5"><a class="hover:text-white" href="https://www.linkedin.com/in/tadjou-tchota">LinkedIn</a><a class="hover:text-white" href="#about" data-i="top">Back to top ↑</a></span>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const T={
+ en:{n1:"About",n2:"R&D Projects",n3:"Hardware & Tech Stack",n4:"Experience",n5:"Contact",cta:"Get in Touch",
+  title:"R&D Engineer | Embedded Systems, Hardware Prototyping & Industrial IoT",
+  pitch:"I design embedded hardware end to end: from schematics and PCB layout to microcontroller firmware, sensor interfacing and bench testing. I turn ideas into working prototypes with CNC milling, laser cutting, 3D printing and robotics, and I build real-time industrial data acquisition chains that connect machines, PLCs and dashboards.",
+  b1:"Explore Technical Projects",b2:"LinkedIn Profile",loc:"Casablanca, Morocco",
+  pint:"Hardware, prototyping and industrial IoT work, from specification to working prototype.",
+  pcb:"PCB Designs",pcbint:"Boards designed from schematic to layout and 3D check, focused on power supply and industrial interfacing.",
+  ed:"Education",ct:"Let's build hardware together",ctp:"Open to hardware design challenges, R&D collaborations and research lab opportunities.",ph:"Phone",top:"Back to top ↑",
+  v3:"3D view",vl:"PCB layout",vs:"Schematic"},
+ fr:{n1:"À propos",n2:"Projets R&D",n3:"Hardware & compétences",n4:"Parcours",n5:"Contact",cta:"Me contacter",
+  title:"Ingénieur R&D | Systèmes embarqués, prototypage hardware & IoT industriel",
+  pitch:"Je conçois du hardware embarqué de bout en bout : des schémas et du routage PCB au firmware sur microcontrôleur, à l'interfaçage de capteurs et aux tests sur banc. Je transforme les idées en prototypes fonctionnels grâce à l'usinage CNC, la découpe laser, l'impression 3D et la robotique, et je construis des chaînes d'acquisition de données industrielles en temps réel qui relient machines, automates et tableaux de bord.",
+  b1:"Découvrir les projets techniques",b2:"Profil LinkedIn",loc:"Casablanca, Maroc",
+  pint:"Hardware, prototypage et IoT industriel, du cahier des charges au prototype fonctionnel.",
+  pcb:"Conception de PCB",pcbint:"Cartes conçues du schéma au routage, avec vérification 3D, axées sur l'alimentation et l'interfaçage industriel.",
+  ed:"Formation",ct:"Construisons du hardware ensemble",ctp:"Ouvert aux challenges de conception hardware, aux collaborations R&D et aux opportunités en laboratoire de recherche.",ph:"Téléphone",top:"Haut de page ↑",
+  v3:"Vue 3D",vl:"Routage PCB",vs:"Schéma"}
+};
+const P=[
+ {t:"KeePI Embedded Board",o:"UM6P Explorer",y:"2023–2024",r:{en:"Hardware Development Lead",fr:"Responsable développement hardware"},
+  d:{en:"Co-design of an embedded electronic board for real-time production data collection: schematic design, simulation and hardware testing, plus a production KPI dashboard.",fr:"Co-conception d'une carte électronique embarquée pour la collecte de données de production en temps réel : schémas, simulation et tests hardware, ainsi qu'un tableau de bord d'indicateurs de production."},
+  g:["Schematic & PCB","Hardware Testing","Real-Time KPI"]},
+ {t:{en:"R&D Prototyping Lab",fr:"Laboratoire de prototypage R&D"},o:"HESTIM",y:{en:"2024–Present",fr:"2024–aujourd'hui"},r:{en:"Technical Lab Manager",fr:"Responsable technique des laboratoires"},
+  d:{en:"Commissioning and integration of 10+ advanced machines (CNC, laser cutting, 3D printing, Elephant Robotics arms) and supervision of 3 R&D projects a year, from specification to working prototype.",fr:"Mise en service et intégration de plus de 10 équipements avancés (CNC, découpe laser, impression 3D, bras robotisés Elephant Robotics) et encadrement de 3 projets R&D par an, du cahier des charges au prototype fonctionnel."},
+  g:["Elephant Robotics","CNC & Laser","3D Printing"]},
+ {t:{en:"Multi-PLC IIoT Pipeline",fr:"Pipeline IIoT multi-automates"},o:"Competence Center on Automation · P3 Group",y:"2022",r:{en:"R&D Automation & IIoT Intern",fr:"Stagiaire R&D automatisme & IIoT"},
+  d:{en:"Communication architecture between PLCs (Siemens S7-1200, PLCnext) over OPC UA, and a telemetry pipeline in Node-RED and Python feeding an industrial performance dashboard.",fr:"Architecture de communication inter-automates (Siemens S7-1200, PLCnext) via OPC UA, et pipeline télémétrique Node-RED / Python alimentant un tableau de bord de performance industrielle."},
+  g:["Siemens S7-1200","OPC UA","Node-RED / Python"]}
+];
+const B=[
+ {t:{en:"4-channel PC817 opto-isolated input module",fr:"Module d'entrées TOR optocouplées PC817, 4 voies"},g:[["b7","v3"],["b8","vl"]],
+  d:{en:"Galvanically isolates the control circuit from the power circuit, filters noise and conditions external signals (sensors, push buttons), as in industrial PLC inputs. Used to connect a machine's sensors and pre-actuators to a Raspberry Pi.",fr:"Isole galvaniquement le circuit de commande du circuit de puissance, protège des signaux parasites et met en forme les signaux extérieurs (capteurs, boutons-poussoirs), comme les entrées d'un automate. Utilisé pour relier les capteurs et pré-actionneurs d'une machine à un Raspberry Pi."},
+  s:{en:["4 × PC817 + status LED","In 5–24 V / 20 mA","Out 3–9 V / 20 mA"],fr:["4 × PC817 + LED d'état","Entrée 5–24 V / 20 mA","Sortie 3–9 V / 20 mA"]}},
+ {t:{en:"Portable 3S Li-ion 4-output 5 V module",fr:"Module d'alimentation portable 3S Li-ion, 4 sorties 5 V"},g:[["b10","v3"],["b9","vs"]],
+  d:{en:"Three 3.7 V Li-ion cells in series (11.1 V) feed four linear 5 V regulators with input and output decoupling. Fuse and power switch isolate the cells to prevent self-discharge.",fr:"Trois accus Li-ion de 3,7 V en série (11,1 V) alimentent quatre régulateurs linéaires 5 V avec découplage en entrée et en sortie. Un fusible et un interrupteur isolent les accus pour éviter l'autodécharge."},
+  s:{en:["4 × 5 V, 1.5 A","2 USB + 2 terminals","Fuse + switch"],fr:["4 × 5 V, 1,5 A","2 USB + 2 borniers","Fusible + interrupteur"]}},
+ {t:{en:"5 V voltage regulator board",fr:"Carte régulateur de tension 5 V"},g:[["b5","v3"],["b6","vl"],["b4","vs"]],
+  d:{en:"Compact L7805CV-based board with input and output filtering, and a diode protecting against reverse current when the input is removed.",fr:"Carte compacte à base de L7805CV avec filtrage en entrée et en sortie, et une diode contre le retour de courant lorsque l'alimentation d'entrée est coupée."},
+  s:{en:["L7805CV","5 V, up to 1.5 A","22 µF / 10 µF filtering"],fr:["L7805CV","5 V, jusqu'à 1,5 A","Filtrage 22 µF / 10 µF"]}},
+ {t:{en:"Astable multivibrator LED flasher",fr:"Clignoteur à multivibrateur astable"},g:[["b3","v3"],["b2","vl"],["b1","vs"]],
+  d:{en:"Two-transistor astable multivibrator alternately flashing two LEDs, on a compact SMD board with mounting holes.",fr:"Multivibrateur astable à deux transistors faisant clignoter deux LED en alternance, sur une carte CMS compacte avec trous de fixation."},
+  s:{en:["2 × MMBT4401","9 V supply","SMD layout"],fr:["2 × MMBT4401","Alimentation 9 V","Routage CMS"]}}
+];
+const S=[
+ [{en:"EDA & Embedded Hardware",fr:"CAO électronique & hardware embarqué"},{en:["KiCad (Schematics, PCB Layout, BOM)","Altium Designer & EasyEDA","Circuit Simulation & Prototyping","ESP32 / ESP32 Super Mini, Raspberry Pi & Microcontroller Architectures","Sensor Interfacing & Signal Conditioning"],fr:["KiCad (schémas, routage PCB, BOM)","Altium Designer & EasyEDA","Simulation de circuits & prototypage","ESP32 / ESP32 Super Mini, Raspberry Pi & architectures microcontrôleurs","Interfaçage capteurs & conditionnement du signal"]}],
+ [{en:"Rapid Prototyping",fr:"Prototypage rapide"},{en:["CNC Milling & Laser Cutting","Additive Manufacturing (3D Printing)","Elephant Robotics Arm Integration","Hardware Debugging & Bench Testing"],fr:["Usinage CNC & découpe laser","Fabrication additive (impression 3D)","Intégration de bras Elephant Robotics","Débogage hardware & tests sur banc"]}],
+ [{en:"IIoT & Automation",fr:"IIoT & automatisme"},{en:["Siemens S7-1200 & PLCnext","OPC UA Industrial Communication","Node-RED","Python & Edge Telemetry","Real-Time KPI Dashboards"],fr:["Siemens S7-1200 & PLCnext","Communication industrielle OPC UA","Node-RED","Python & télémétrie edge","Tableaux de bord KPI temps réel"]}],
+ [{en:"Maintenance & Management",fr:"Maintenance & management"},{en:["Industrial Risk & Reliability Engineering","Technical Project Management (R&D)","Laboratory & Equipment Commissioning","Languages: French (Native), English"],fr:["Risques industriels & fiabilité","Gestion de projets techniques (R&D)","Mise en service de laboratoires & d'équipements","Langues : français (natif), anglais"]}]
+];
+const E=[
+ [{en:"May 2024 – Present",fr:"Mai 2024 – aujourd'hui"},{en:"Technical Manager — Pedagogical & R&D Labs",fr:"Responsable technique — Laboratoires pédagogiques & R&D"},"HESTIM, Casablanca"],
+ [{en:"Oct. 2023 – June 2024",fr:"Oct. 2023 – juin 2024"},{en:"Hardware Development Lead — KeePI",fr:"Responsable développement hardware — KeePI"},"UM6P Explorer, Ben Guerir"],
+ [{en:"Dec. 2021 – Apr. 2024",fr:"Déc. 2021 – avr. 2024"},{en:"Laboratory Technician",fr:"Technicien de laboratoire"},"HESTIM, Casablanca"],
+ [{en:"Mar. 2022 – Aug. 2022",fr:"Mars 2022 – août 2022"},{en:"R&D Automation & IIoT Intern",fr:"Stagiaire R&D automatisme & IIoT"},"Competence Center on Automation / P3 Group"]
+];
+const D=[
+ ["2025 – 2026",{en:"Master 2 in Industrial Risks & Maintenance",fr:"Master 2 Risques industriels et maintenance"},"Université du Littoral Côte d'Opale (ULCO)"],
+ ["2025 – 2026",{en:"Master 2 in Industrial Maintenance Management",fr:"Master 2 Management de la maintenance industrielle"},"HESTIM"],
+ ["2024 – 2025",{en:"Master 1 in Industrial Engineering — Risks & Maintenance",fr:"Master 1 Génie industriel — Risques industriels et maintenance"},"ULCO"],
+ ["2022 – 2023",{en:"Professional Bachelor's Degree in Industrial Maintenance",fr:"Licence professionnelle Maintenance industrielle"},"CNAM"],
+ ["2019 – 2021",{en:"Specialized Technician Diploma in Electromechanics & Automated Systems",fr:"DTS Électromécanique des systèmes automatisés"},"ISTA Ben Ahmed"]
+];
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const tags=a=>a.map(t=>`<span class="tag">${esc(t)}</span>`).join('');
+let L='en';
+const x=v=>typeof v==='object'&&!Array.isArray(v)?v[L]:v;
+
+function render(){
+ document.documentElement.lang=L;
+ document.querySelectorAll('[data-i]').forEach(e=>{const v=T[L][e.dataset.i];if(v)e.textContent=v});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===L)));
+ $('cards').innerHTML=P.map(p=>`<article class="bg-base border border-slate-200 rounded-2xl p-6 flex flex-col hover:border-accent hover:shadow-lg transition">
+  <div class="flex items-center justify-between gap-3 text-sm flex-wrap"><span class="font-mono text-accent">${esc(x(p.y))}</span><span class="flex items-center gap-1.5 text-slate-500"><span class="w-2 h-2 rounded-full bg-ok"></span>${esc(p.o)}</span></div>
+  <h3 class="mt-4 text-xl font-bold">${esc(x(p.t))}</h3><p class="text-sm font-semibold text-slate-500 mt-1">${esc(x(p.r))}</p>
+  <p class="mt-4 text-slate-600 leading-relaxed">${esc(x(p.d))}</p>
+  <div class="mt-auto pt-5 flex flex-wrap gap-2">${tags(p.g)}</div></article>`).join('');
+ $('boards').innerHTML=B.map((b,i)=>`<article class="bg-base border border-slate-200 rounded-2xl overflow-hidden flex flex-col">
+  <div id="g${i}" class="gal flex overflow-x-auto bg-slate-100">${b.g.map(([f,c])=>`<figure class="relative shrink-0 w-full aspect-[4/3] flex items-center justify-center p-3 m-0"><img src="img/${f}.jpg" alt="${esc(x(b.t))}, ${T[L][c]}" loading="lazy" class="max-w-full max-h-full object-contain"><figcaption class="absolute left-3 bottom-3 bg-ink text-white text-xs font-mono rounded px-2 py-1">${T[L][c]}</figcaption></figure>`).join('')}</div>
+  <div class="flex flex-wrap gap-2 px-6 pt-4">${b.g.map(([f,c],j)=>`<button type="button" data-g="${i}" data-j="${j}" aria-pressed="${j?'false':'true'}" class="gbtn text-xs font-semibold rounded-full border border-slate-300 px-3.5 py-2 aria-pressed:bg-accent aria-pressed:text-white aria-pressed:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">${T[L][c]}</button>`).join('')}</div>
+  <div class="p-6 pt-4 flex flex-col gap-3 flex-1"><h4 class="text-lg font-bold">${esc(x(b.t))}</h4><p class="text-slate-600 leading-relaxed">${esc(x(b.d))}</p><div class="mt-auto pt-2 flex flex-wrap gap-2">${tags(x(b.s))}</div></div></article>`).join('');
+ const mark=(i,j)=>document.querySelectorAll(`.gbtn[data-g="${i}"]`).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.j==j)));
+ document.querySelectorAll('.gbtn').forEach(b=>b.addEventListener('click',()=>{const g=$('g'+b.dataset.g);g.scrollTo({left:g.clientWidth*b.dataset.j,behavior:'smooth'});mark(b.dataset.g,b.dataset.j)}));
+ document.querySelectorAll('.gal').forEach(g=>g.addEventListener('scroll',()=>mark(g.id.slice(1),Math.round(g.scrollLeft/g.clientWidth)),{passive:true}));
+ $('skills').innerHTML=S.map(([h,l])=>`<div class="bg-white border border-slate-200 rounded-2xl p-6"><h3 class="font-bold text-lg flex items-center gap-2"><span class="w-1.5 h-5 rounded bg-accent shrink-0"></span>${esc(x(h))}</h3><ul class="mt-5 space-y-2.5">${x(l).map(s=>`<li class="font-mono text-[13px] text-slate-700 bg-base border border-slate-200 rounded-md px-3 py-2">${esc(s)}</li>`).join('')}</ul></div>`).join('');
+ const tl=a=>a.map(([d,t,o])=>`<li class="ml-6 pb-8 last:pb-0 relative"><span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-white border-[3px] border-accent"></span><span class="font-mono text-sm text-accent">${esc(x(d))}</span><h3 class="mt-1 font-bold text-lg leading-snug">${esc(x(t))}</h3><p class="text-slate-500">${esc(o)}</p></li>`).join('');
+ $('exp').innerHTML=tl(E);$('edu').innerHTML=tl(D);
+}
+try{const s=localStorage.getItem('tt-lang');if(s==='fr'||s==='en')L=s}catch(e){}
+render();
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{L=b.dataset.l;try{localStorage.setItem('tt-lang',L)}catch(e){}render()}));
+
+const mb=$('mbtn'),mn=$('mnav');
+mb.addEventListener('click',()=>{const o=mn.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!o))});
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList.add('hidden');mb.setAttribute('aria-expanded','false')}));
+}
+</script>
+</body>
+</html>
