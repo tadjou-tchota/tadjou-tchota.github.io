@@ -33,6 +33,7 @@ body{overflow-x:clip}
     <div class="hidden lg:flex items-center gap-6 text-[15px] text-slate-600">
       <a class="hover:text-accent" href="#about" data-i="n1">About</a>
       <a class="hover:text-accent" href="#projects" data-i="n2">R&amp;D Projects</a>
+      <a class="hover:text-accent" href="#teaching" data-i="n6">Teaching</a>
       <a class="hover:text-accent" href="#stack" data-i="n3">Hardware &amp; Tech Stack</a>
       <a class="hover:text-accent" href="#experience" data-i="n4">Experience</a>
       <a class="hover:text-accent" href="#contact" data-i="n5">Contact</a>
@@ -50,7 +51,7 @@ body{overflow-x:clip}
   </nav>
   <div id="mnav" class="lg:hidden hidden border-t border-slate-200 bg-base">
     <div class="max-w-6xl mx-auto px-5 py-3 flex flex-col text-[15px]">
-      <a class="py-2.5" href="#about" data-i="n1">About</a><a class="py-2.5" href="#projects" data-i="n2">R&amp;D Projects</a><a class="py-2.5" href="#stack" data-i="n3">Hardware &amp; Tech Stack</a><a class="py-2.5" href="#experience" data-i="n4">Experience</a><a class="py-2.5" href="#contact" data-i="n5">Contact</a>
+      <a class="py-2.5" href="#about" data-i="n1">About</a><a class="py-2.5" href="#projects" data-i="n2">R&amp;D Projects</a><a class="py-2.5" href="#teaching" data-i="n6">Teaching</a><a class="py-2.5" href="#stack" data-i="n3">Hardware &amp; Tech Stack</a><a class="py-2.5" href="#experience" data-i="n4">Experience</a><a class="py-2.5" href="#contact" data-i="n5">Contact</a>
       <a class="py-2.5 text-accent font-semibold" href="#contact" data-i="cta">Get in Touch</a>
     </div>
   </div>
@@ -92,7 +93,14 @@ body{overflow-x:clip}
   </div>
 </section>
 
-<section id="stack" class="max-w-6xl mx-auto px-5 py-20">
+<section id="teaching" class="max-w-6xl mx-auto px-5 py-20">
+  <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight" data-i="tch">Teaching Activities</h2>
+  <p class="mt-3 text-slate-600 max-w-2xl" data-i="tchint">Lab sessions, courses and workshops I have designed and delivered.</p>
+  <div id="tfilter" class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter"></div>
+  <div id="tgrid" class="mt-6 grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+
+<section id="stack" class="max-w-6xl mx-auto px-5 py-20 border-t border-slate-200">
   <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight" data-i="n3">Hardware &amp; Tech Stack</h2>
   <div id="skills" class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
 </section>
@@ -135,7 +143,7 @@ const T={
   pitch:"I design embedded hardware end to end: from schematics and PCB layout to microcontroller firmware, sensor interfacing and bench testing. I turn ideas into working prototypes with CNC milling, laser cutting, 3D printing and robotics, and I build real-time industrial data acquisition chains that connect machines, PLCs and dashboards.",
   b1:"Explore Technical Projects",b2:"LinkedIn Profile",loc:"Casablanca, Morocco",
   pint:"Hardware, prototyping and industrial IoT work, from specification to working prototype.",
-  pcb:"PCB Designs",pcbint:"Boards designed from schematic to layout and 3D check, focused on power supply and industrial interfacing.",
+  n6:"Teaching",tch:"Teaching Activities",tchint:"Lab sessions, courses and workshops I have designed and delivered.",all:"All",lab:"Lab work",course:"Course",workshop:"Workshop",tload:"Loading…",terr:"The teaching activities could not be loaded.",tnone:"No activity in this category yet.",pcb:"PCB Designs",pcbint:"Boards designed from schematic to layout and 3D check, focused on power supply and industrial interfacing.",
   ed:"Education",ct:"Let's build hardware together",ctp:"Open to hardware design challenges, R&D collaborations and research lab opportunities.",ph:"Phone",top:"Back to top ↑",
   v3:"3D view",vl:"PCB layout",vs:"Schematic"},
  fr:{n1:"À propos",n2:"Projets R&D",n3:"Hardware & compétences",n4:"Parcours",n5:"Contact",cta:"Me contacter",
@@ -143,7 +151,7 @@ const T={
   pitch:"Je conçois du hardware embarqué de bout en bout : des schémas et du routage PCB au firmware sur microcontrôleur, à l'interfaçage de capteurs et aux tests sur banc. Je transforme les idées en prototypes fonctionnels grâce à l'usinage CNC, la découpe laser, l'impression 3D et la robotique, et je construis des chaînes d'acquisition de données industrielles en temps réel qui relient machines, automates et tableaux de bord.",
   b1:"Découvrir les projets techniques",b2:"Profil LinkedIn",loc:"Casablanca, Maroc",
   pint:"Hardware, prototypage et IoT industriel, du cahier des charges au prototype fonctionnel.",
-  pcb:"Conception de PCB",pcbint:"Cartes conçues du schéma au routage, avec vérification 3D, axées sur l'alimentation et l'interfaçage industriel.",
+  n6:"Pédagogie",tch:"Activités pédagogiques",tchint:"Travaux pratiques, cours et ateliers que j\'ai conçus et animés.",all:"Tout",lab:"Travaux pratiques",course:"Cours",workshop:"Atelier",tload:"Chargement…",terr:"Les activités pédagogiques n\'ont pas pu être chargées.",tnone:"Aucune activité dans cette catégorie pour le moment.",pcb:"Conception de PCB",pcbint:"Cartes conçues du schéma au routage, avec vérification 3D, axées sur l'alimentation et l'interfaçage industriel.",
   ed:"Formation",ct:"Construisons du hardware ensemble",ctp:"Ouvert aux challenges de conception hardware, aux collaborations R&D et aux opportunités en laboratoire de recherche.",ph:"Téléphone",top:"Haut de page ↑",
   v3:"Vue 3D",vl:"Routage PCB",vs:"Schéma"}
 };
@@ -215,7 +223,31 @@ function render(){
  $('skills').innerHTML=S.map(([h,l])=>`<div class="bg-white border border-slate-200 rounded-2xl p-6"><h3 class="font-bold text-lg flex items-center gap-2"><span class="w-1.5 h-5 rounded bg-accent shrink-0"></span>${esc(x(h))}</h3><ul class="mt-5 space-y-2.5">${x(l).map(s=>`<li class="font-mono text-[13px] text-slate-700 bg-base border border-slate-200 rounded-md px-3 py-2">${esc(s)}</li>`).join('')}</ul></div>`).join('');
  const tl=a=>a.map(([d,t,o])=>`<li class="ml-6 pb-8 last:pb-0 relative"><span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-white border-[3px] border-accent"></span><span class="font-mono text-sm text-accent">${esc(x(d))}</span><h3 class="mt-1 font-bold text-lg leading-snug">${esc(x(t))}</h3><p class="text-slate-500">${esc(o)}</p></li>`).join('');
  $('exp').innerHTML=tl(E);$('edu').innerHTML=tl(D);
+ renderTeaching();
 }
+// ---- Teaching activities: loaded from teaching.json ----
+let TA=null,TF='all',TE=false;
+const tx=v=>v==null?'':typeof v==='object'?(v[L]||v.en||v.fr||''):String(v);
+const TC={lab:'bg-sky-50 text-sky-700 border-sky-200',course:'bg-indigo-50 text-indigo-700 border-indigo-200',workshop:'bg-emerald-50 text-emerald-700 border-emerald-200'};
+function renderTeaching(){
+ const g=$('tgrid'),f=$('tfilter');
+ if(TE){f.innerHTML='';g.innerHTML=`<p class="text-slate-500">${T[L].terr}</p>`;return}
+ if(!TA){f.innerHTML='';g.innerHTML=`<p class="text-slate-500">${T[L].tload}</p>`;return}
+ const types=['all',...['lab','course','workshop'].filter(t=>TA.some(a=>a.type===t))];
+ f.innerHTML=types.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===TF}" class="tbtn text-sm font-semibold rounded-full border border-slate-300 px-4 py-2 aria-pressed:bg-ink aria-pressed:text-white aria-pressed:border-ink">${T[L][t]}</button>`).join('');
+ f.querySelectorAll('.tbtn').forEach(b=>b.addEventListener('click',()=>{TF=b.dataset.t;renderTeaching()}));
+ const list=TA.filter(a=>TF==='all'||a.type===TF);
+ g.innerHTML=list.length?list.map(a=>{const ty=TC[a.type]?a.type:'workshop';return `<article class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col">
+  <div class="flex items-center justify-between gap-3 flex-wrap"><span class="text-xs font-semibold border rounded-full px-2.5 py-1 ${TC[ty]}">${T[L][ty]}</span><span class="font-mono text-sm text-accent">${esc(tx(a.date))}</span></div>
+  <h3 class="mt-4 text-lg font-bold leading-snug">${esc(tx(a.title))}</h3>
+  ${a.place||a.audience?`<p class="text-sm font-semibold text-slate-500 mt-1">${esc([tx(a.place),tx(a.audience)].filter(Boolean).join(' · '))}</p>`:''}
+  <p class="mt-3 text-slate-600 leading-relaxed">${esc(tx(a.description))}</p>
+  ${Array.isArray(a.tags)&&a.tags.length?`<div class="mt-auto pt-4 flex flex-wrap gap-2">${tags(a.tags.map(String))}</div>`:''}
+  ${/^https?:\/\//.test(a.link||'')?`<a href="${esc(a.link).replace(/"/g,'&quot;')}" class="mt-4 text-accent font-semibold text-sm hover:underline">${L==='fr'?'En savoir plus →':'Learn more →'}</a>`:''}
+ </article>`}).join(''):`<p class="text-slate-500">${T[L].tnone}</p>`;
+}
+fetch('teaching.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{TA=(Array.isArray(d)?d:d.activities||[]).filter(a=>a&&a.title);renderTeaching()}).catch(()=>{TE=true;renderTeaching()});
+
 try{const s=localStorage.getItem('tt-lang');if(s==='fr'||s==='en')L=s}catch(e){}
 render();
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{L=b.dataset.l;try{localStorage.setItem('tt-lang',L)}catch(e){}render()}));

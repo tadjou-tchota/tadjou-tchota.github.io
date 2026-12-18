@@ -1,0 +1,20 @@
+[
+  {
+    "type": "workshop",
+    "date": "Dec. 2026",
+    "title": {
+      "en": "Discovering New Technologies (Workshop 1/6)",
+      "fr": "Découverte de nouvelles technologies (Atelier 1/6)"
+    },
+    "place": "HESTIM, Casablanca",
+    "audience": {
+      "en": "Engineering students",
+      "fr": "Étudiants ingénieurs"
+    },
+    "description": {
+      "en": "First workshop of a six-part series preparing student teams for an internal, then external, technology competition.",
+      "fr": "Premier atelier d'une série de six préparant des équipes d'étudiants à une compétition technologique interne, puis externe."
+    },
+    "tags": ["Prototyping", "Innovation"]
+  }
+]
