@@ -1,5 +1,31 @@
 [
   {
+    "type": "lab",
+    "date": {
+      "en": "Semester 3",
+      "fr": "Semestre 3"
+    },
+    "title": {
+      "en": "Direct-On-Line and Star-Delta Starting of a Three-Phase Induction Motor",
+      "fr": "Démarrage direct et étoile-triangle d'un moteur asynchrone triphasé"
+    },
+    "place": "HESTIM, Casablanca",
+    "audience": {
+      "en": "2nd-year students, GIL & GC",
+      "fr": "Étudiants 2A, GIL & GC"
+    },
+    "description": {
+      "en": "7-hour simulation lab in pairs built around a construction-site scenario: reading motor nameplates to pick the motor compatible with a 230/400 V network, then wiring a reversing starter and a timed star-delta starter with electrical interlocking.",
+      "fr": "TP de simulation de 7 h en binôme autour d'un scénario de chantier : lecture de plaques signalétiques pour choisir le moteur compatible avec un réseau 230/400 V, puis câblage d'un départ-moteur avec inversion de sens et d'un démarrage étoile-triangle temporisé avec verrouillage électrique."
+    },
+    "tags": [
+      "CADe_SIMU",
+      "PC_SIMU",
+      "Induction motor",
+      "Star-delta"
+    ]
+  },
+  {
     "type": "workshop",
     "date": "Dec. 2026",
     "title": {
@@ -15,6 +41,9 @@
       "en": "First workshop of a six-part series preparing student teams for an internal, then external, technology competition.",
       "fr": "Premier atelier d'une série de six préparant des équipes d'étudiants à une compétition technologique interne, puis externe."
     },
-    "tags": ["Prototyping", "Innovation"]
+    "tags": [
+      "Prototyping",
+      "Innovation"
+    ]
   }
 ]
