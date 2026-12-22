@@ -10,10 +10,30 @@
       "fr": "Portail étudiant unique de la Plateforme Technologique de HESTIM. Un seul QR code donne accès à tous les services ci-dessous : prise de rendez-vous, réservation d'une machine, emprunt de matériel et pointage."
     },
     "features": {
-      "en": ["Single entry point for students", "Links H-Équip, H-Présence, H-Matériel and SimplyRdv", "Consistent visual identity across services"],
-      "fr": ["Point d'entrée unique pour les étudiants", "Relie H-Équip, H-Présence, H-Matériel et SimplyRdv", "Identité visuelle commune à tous les services"]
+      "en": [
+        "Single entry point for students",
+        "Links H-Équip, H-Présence, H-Matériel and SimplyRdv",
+        "Consistent visual identity across services"
+      ],
+      "fr": [
+        "Point d'entrée unique pour les étudiants",
+        "Relie H-Équip, H-Présence, H-Matériel et SimplyRdv",
+        "Identité visuelle commune à tous les services"
+      ]
     },
-    "tags": ["Portal", "QR code"]
+    "tags": [
+      "Portal",
+      "QR code"
+    ],
+    "images": [
+      {
+        "src": "img/tools/hlabs-qr.jpg",
+        "caption": {
+          "en": "Portal poster",
+          "fr": "Affiche du portail"
+        }
+      }
+    ]
   },
   {
     "name": "H-Équip & H-Présence",
@@ -26,10 +46,69 @@
       "fr": "Suit l'utilisation des machines dans huit pôles, de la robotique et du FabLab à l'atelier flexible et à la mini-usine, avec un tableau de bord KPI pour la Direction."
     },
     "features": {
-      "en": ["QR terminal on each machine", "Bookings and walk-in sessions", "Breakage log with photo evidence", "Faults routed to technician planning", "Student check-in / check-out (H-Présence)"],
-      "fr": ["Borne QR sur chaque machine", "Réservations et sessions libres", "Registre des casses avec photos", "Pannes transmises au planning technicien", "Pointage arrivée / départ (H-Présence)"]
+      "en": [
+        "QR terminal on each machine",
+        "Bookings and walk-in sessions",
+        "Breakage log with photo evidence",
+        "Faults routed to technician planning",
+        "Student check-in / check-out (H-Présence)"
+      ],
+      "fr": [
+        "Borne QR sur chaque machine",
+        "Réservations et sessions libres",
+        "Registre des casses avec photos",
+        "Pannes transmises au planning technicien",
+        "Pointage arrivée / départ (H-Présence)"
+      ]
     },
-    "tags": ["Apps Script", "KPI dashboard"]
+    "tags": [
+      "Apps Script",
+      "KPI dashboard"
+    ],
+    "images": [
+      {
+        "src": "img/tools/hequip-planning-tp.jpg",
+        "caption": {
+          "en": "Lab-session planning",
+          "fr": "Planning TP"
+        }
+      },
+      {
+        "src": "img/tools/hequip-equipements.jpg",
+        "caption": {
+          "en": "Equipment planning",
+          "fr": "Planning équipements"
+        }
+      },
+      {
+        "src": "img/tools/hequip-bornes-qr.jpg",
+        "caption": {
+          "en": "QR terminals",
+          "fr": "Bornes QR"
+        }
+      },
+      {
+        "src": "img/tools/hequip-dashboard.jpg",
+        "caption": {
+          "en": "Dashboard",
+          "fr": "Tableau de bord"
+        }
+      },
+      {
+        "src": "img/tools/hequip-casse.jpg",
+        "caption": {
+          "en": "Breakage log",
+          "fr": "Registre casse"
+        }
+      },
+      {
+        "src": "img/tools/hpresence-qr.jpg",
+        "caption": {
+          "en": "H-Présence poster",
+          "fr": "Affiche H-Présence"
+        }
+      }
+    ]
   },
   {
     "name": "H-Matériel",
@@ -42,10 +121,34 @@
       "fr": "Application web de prêt de matériel et de composants aux étudiants, et de suivi du stock, gérée par l'équipe de la Plateforme."
     },
     "features": {
-      "en": ["Sign-up with school account, validated by staff", "Student reservations", "Supervisor validation of project component lists", "Automatic e-mail notifications", "Read-only observer role"],
-      "fr": ["Inscription avec le compte de l'école, validée par le personnel", "Réservations par les étudiants", "Validation des listes de composants par l'encadrant", "Notifications automatiques par e-mail", "Rôle observateur en lecture seule"]
+      "en": [
+        "Sign-up with school account, validated by staff",
+        "Student reservations",
+        "Supervisor validation of project component lists",
+        "Automatic e-mail notifications",
+        "Read-only observer role"
+      ],
+      "fr": [
+        "Inscription avec le compte de l'école, validée par le personnel",
+        "Réservations par les étudiants",
+        "Validation des listes de composants par l'encadrant",
+        "Notifications automatiques par e-mail",
+        "Rôle observateur en lecture seule"
+      ]
     },
-    "tags": ["Apps Script", "Google Sheets"]
+    "tags": [
+      "Apps Script",
+      "Google Sheets"
+    ],
+    "images": [
+      {
+        "src": "img/tools/hmateriel.jpg",
+        "caption": {
+          "en": "Admin home",
+          "fr": "Accueil administrateur"
+        }
+      }
+    ]
   },
   {
     "name": "SimplyRdv",
@@ -58,10 +161,32 @@
       "fr": "Page de réservation où étudiants et collègues choisissent un créneau qui arrive directement dans l'agenda Google de la personne, à côté de ses activités prévues de la semaine."
     },
     "features": {
-      "en": ["Short student slots and longer meetings", "In person or Google Meet", "Weekly activities shown on the page", "Multi-user: each host gets bookings in their own calendar"],
-      "fr": ["Créneaux courts pour les étudiants, plus longs pour les réunions", "En présentiel ou sur Google Meet", "Activités de la semaine affichées sur la page", "Multi-utilisateur : chacun reçoit ses rendez-vous dans son agenda"]
+      "en": [
+        "Short student slots and longer meetings",
+        "In person or Google Meet",
+        "Weekly activities shown on the page",
+        "Multi-user: each host gets bookings in their own calendar"
+      ],
+      "fr": [
+        "Créneaux courts pour les étudiants, plus longs pour les réunions",
+        "En présentiel ou sur Google Meet",
+        "Activités de la semaine affichées sur la page",
+        "Multi-utilisateur : chacun reçoit ses rendez-vous dans son agenda"
+      ]
     },
-    "tags": ["Apps Script", "Google Calendar"]
+    "tags": [
+      "Apps Script",
+      "Google Calendar"
+    ],
+    "images": [
+      {
+        "src": "img/tools/simplyrdv.jpg",
+        "caption": {
+          "en": "Choosing a person",
+          "fr": "Choix de la personne"
+        }
+      }
+    ]
   },
   {
     "name": "H-Tech Planning",
@@ -74,9 +199,22 @@
       "fr": "Outil de planification partagé pour un technicien rattaché à deux services : les responsables planifient, le technicien déclare ses heures et exporte un rapport PDF."
     },
     "features": {
-      "en": ["Occupancy rate by department", "Breakdown by activity type", "PDF activity report", "Built-in lab-session procedure"],
-      "fr": ["Taux d'occupation par service", "Répartition par famille d'activité", "Rapport d'activité en PDF", "Procédure TP intégrée"]
+      "en": [
+        "Occupancy rate by department",
+        "Breakdown by activity type",
+        "PDF activity report",
+        "Built-in lab-session procedure"
+      ],
+      "fr": [
+        "Taux d'occupation par service",
+        "Répartition par famille d'activité",
+        "Rapport d'activité en PDF",
+        "Procédure TP intégrée"
+      ]
     },
-    "tags": ["Apps Script", "PDF reports"]
+    "tags": [
+      "Apps Script",
+      "PDF reports"
+    ]
   }
 ]

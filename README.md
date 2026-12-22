@@ -51,3 +51,6 @@ La section « H-Labs » se remplit à partir du fichier `tools.json`, de la mêm
 
 - Seul `name` est obligatoire. `status` et `link` sont facultatifs.
 - Le premier outil du fichier s'affiche en grand, sur toute la largeur.
+- Pour ajouter des captures d'écran : déposez les images dans `img/tools/`, puis ajoutez au bloc de l'outil :
+  `"images": [ { "src": "img/tools/mon-image.jpg", "caption": { "en": "Dashboard", "fr": "Tableau de bord" } } ]`
+- Floutez les noms, e-mails et photos d'étudiants ou de collègues, ainsi que les QR codes qui ouvrent de vrais formulaires, avant de déposer une capture : le site est public.
