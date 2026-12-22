@@ -215,6 +215,22 @@
     "tags": [
       "Apps Script",
       "PDF reports"
+    ],
+    "images": [
+      {
+        "src": "img/tools/htech-planning.jpg",
+        "caption": {
+          "en": "Technician planning",
+          "fr": "Planning du technicien"
+        }
+      },
+      {
+        "src": "img/tools/htech-historique.jpg",
+        "caption": {
+          "en": "History & PDF report",
+          "fr": "Historique & rapport PDF"
+        }
+      }
     ]
   }
 ]
