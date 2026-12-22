@@ -1,0 +1,82 @@
+[
+  {
+    "name": "H-Labs",
+    "tagline": {
+      "en": "One QR code, every lab service",
+      "fr": "Un seul QR code pour tous les services des laboratoires"
+    },
+    "description": {
+      "en": "Single student portal for the HESTIM Technology Platform. One QR code gives access to every service below: booking an appointment, reserving a machine, borrowing material and checking in.",
+      "fr": "Portail étudiant unique de la Plateforme Technologique de HESTIM. Un seul QR code donne accès à tous les services ci-dessous : prise de rendez-vous, réservation d'une machine, emprunt de matériel et pointage."
+    },
+    "features": {
+      "en": ["Single entry point for students", "Links H-Équip, H-Présence, H-Matériel and SimplyRdv", "Consistent visual identity across services"],
+      "fr": ["Point d'entrée unique pour les étudiants", "Relie H-Équip, H-Présence, H-Matériel et SimplyRdv", "Identité visuelle commune à tous les services"]
+    },
+    "tags": ["Portal", "QR code"]
+  },
+  {
+    "name": "H-Équip & H-Présence",
+    "tagline": {
+      "en": "Equipment governance for 8 labs",
+      "fr": "Gouvernance des équipements de 8 pôles"
+    },
+    "description": {
+      "en": "Tracks how the platform's machines are used across eight labs, from robotics and FabLab to the flexible workshop and mini-factory, and gives management a KPI dashboard.",
+      "fr": "Suit l'utilisation des machines dans huit pôles, de la robotique et du FabLab à l'atelier flexible et à la mini-usine, avec un tableau de bord KPI pour la Direction."
+    },
+    "features": {
+      "en": ["QR terminal on each machine", "Bookings and walk-in sessions", "Breakage log with photo evidence", "Faults routed to technician planning", "Student check-in / check-out (H-Présence)"],
+      "fr": ["Borne QR sur chaque machine", "Réservations et sessions libres", "Registre des casses avec photos", "Pannes transmises au planning technicien", "Pointage arrivée / départ (H-Présence)"]
+    },
+    "tags": ["Apps Script", "KPI dashboard"]
+  },
+  {
+    "name": "H-Matériel",
+    "tagline": {
+      "en": "Student equipment loans and stock",
+      "fr": "Emprunts de matériel et stock"
+    },
+    "description": {
+      "en": "Web app for lending lab equipment and components to students and keeping the stock up to date, run by the platform team.",
+      "fr": "Application web de prêt de matériel et de composants aux étudiants, et de suivi du stock, gérée par l'équipe de la Plateforme."
+    },
+    "features": {
+      "en": ["Sign-up with school account, validated by staff", "Student reservations", "Supervisor validation of project component lists", "Automatic e-mail notifications", "Read-only observer role"],
+      "fr": ["Inscription avec le compte de l'école, validée par le personnel", "Réservations par les étudiants", "Validation des listes de composants par l'encadrant", "Notifications automatiques par e-mail", "Rôle observateur en lecture seule"]
+    },
+    "tags": ["Apps Script", "Google Sheets"]
+  },
+  {
+    "name": "SimplyRdv",
+    "tagline": {
+      "en": "Appointment booking synced with Google Calendar",
+      "fr": "Prise de rendez-vous synchronisée avec Google Agenda"
+    },
+    "description": {
+      "en": "Booking page where students and colleagues pick a slot that lands directly in the host's Google Calendar, alongside the host's planned weekly activities.",
+      "fr": "Page de réservation où étudiants et collègues choisissent un créneau qui arrive directement dans l'agenda Google de la personne, à côté de ses activités prévues de la semaine."
+    },
+    "features": {
+      "en": ["Short student slots and longer meetings", "In person or Google Meet", "Weekly activities shown on the page", "Multi-user: each host gets bookings in their own calendar"],
+      "fr": ["Créneaux courts pour les étudiants, plus longs pour les réunions", "En présentiel ou sur Google Meet", "Activités de la semaine affichées sur la page", "Multi-utilisateur : chacun reçoit ses rendez-vous dans son agenda"]
+    },
+    "tags": ["Apps Script", "Google Calendar"]
+  },
+  {
+    "name": "H-Tech Planning",
+    "tagline": {
+      "en": "Planning and reporting for a multi-service technician",
+      "fr": "Planification et suivi d'un technicien multi-services"
+    },
+    "description": {
+      "en": "Shared planning tool for a technician working for two departments: managers schedule tasks, the technician logs hours and exports a PDF report.",
+      "fr": "Outil de planification partagé pour un technicien rattaché à deux services : les responsables planifient, le technicien déclare ses heures et exporte un rapport PDF."
+    },
+    "features": {
+      "en": ["Occupancy rate by department", "Breakdown by activity type", "PDF activity report", "Built-in lab-session procedure"],
+      "fr": ["Taux d'occupation par service", "Répartition par famille d'activité", "Rapport d'activité en PDF", "Procédure TP intégrée"]
+    },
+    "tags": ["Apps Script", "PDF reports"]
+  }
+]

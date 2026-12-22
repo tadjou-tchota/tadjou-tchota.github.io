@@ -32,3 +32,22 @@ Modèle d'une activité :
 - Un texte peut être écrit dans une seule langue : `"title": "Mon titre"`.
 - Les blocs sont séparés par une virgule, sans virgule après le dernier. Utilisez des guillemets droits `"`.
 - Les activités s'affichent dans l'ordre du fichier : mettez la plus récente en premier.
+
+## Modifier les outils H-Labs
+
+La section « H-Labs » se remplit à partir du fichier `tools.json`, de la même façon que `teaching.json`.
+
+```json
+{
+  "name": "Nom de l'outil",
+  "tagline": { "en": "One-line summary", "fr": "Résumé en une ligne" },
+  "description": { "en": "Short description.", "fr": "Courte description." },
+  "features": { "en": ["Feature 1", "Feature 2"], "fr": ["Fonction 1", "Fonction 2"] },
+  "tags": ["Apps Script"],
+  "status": { "en": "In use", "fr": "En service" },
+  "link": "https://..."
+}
+```
+
+- Seul `name` est obligatoire. `status` et `link` sont facultatifs.
+- Le premier outil du fichier s'affiche en grand, sur toute la largeur.
